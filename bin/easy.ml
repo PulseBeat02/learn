@@ -1,8 +1,3 @@
-let main () = begin
-  let x = 5 in
-  print_endline (string_of_int x)
-end
-
 let square x = x * x
 let double x = x * 2
 let triple x = x * 3

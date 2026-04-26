@@ -1,4 +1,4 @@
-(executable
- (public_name learn)
- (name main)
+(executables
+ (public_names learn - -)
+ (names main easy medium)
  (libraries learn))
